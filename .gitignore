@@ -1,0 +1,54 @@
+# NexStore Git Ignore
+
+# Dependencies
+node_modules/
+.npm
+/services/*/node_modules/
+/client/node_modules/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Databases (SQLite)
+*.db
+*.db-journal
+*.sqlite
+
+# Build Output
+dist/
+dist-ssr/
+build/
+.vite
+/client/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Misc
+.agent/
+.gemini/
+brain/
+walkthrough.md
+task.md
+implementation_plan.md

@@ -1,0 +1,23 @@
+{
+  "name": "ecommerce-microservices",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "services/*",
+    "client"
+  ],
+  "scripts": {
+    "dev:auth": "npm run dev --workspace=@ecommerce/auth-service",
+    "dev:product": "npm run dev --workspace=@ecommerce/product-service",
+    "dev:order": "npm run dev --workspace=@ecommerce/order-service",
+    "dev:notification": "npm run dev --workspace=@ecommerce/notification-service",
+    "dev:event-bus": "npm run dev --workspace=@ecommerce/event-bus",
+    "dev:client": "npm run dev --workspace=client",
+    "dev": "concurrently \"npm:dev:*\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
